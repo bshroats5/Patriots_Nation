@@ -3,7 +3,7 @@ layout: post
 title: "Cross Country Brings Home The Red Banner"
 date: 2026-12-3
 author: admin
-image: /images/General/Cross-Country-Red-Banner.webp
+image: /images/General/Cross-Country-Red-Banner.png
 image_credit: "Photos from University of the Cumberlands"
 description: "An look at the National Championship Cross Country Team"
 ---
