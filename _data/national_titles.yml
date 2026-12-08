@@ -3,6 +3,10 @@
 # year: a four digit number. sport: the team. gender: optional. detail: optional note.
 
 - year: 2026
+  gender: "Women's"
+  sport: "Soccer"
+
+- year: 2026
   gender: "Men's"
   sport: "Cross Country"
 
