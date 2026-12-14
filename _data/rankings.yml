@@ -30,7 +30,7 @@
   gender: "Women's"
   rank: 4
   poll: "NAIA Poll"
-  record: "10-2-3"
+  record: "11-2-3"
   poll_url: "https://www.naia.org/sports/womens-soccer/polls/"
 
 #- sport: "Soccer"
@@ -61,30 +61,58 @@
   record: "560 pts"
   poll_url: "https://www.naia.org/sports/mens-cross-country/ratings/"
 
-- sport: "Basketball"
-  gender: "Women's"
-  rank: "RV"
-  poll: "NAIA Poll"
-  record: "0-0"
-  poll_url: "https://www.naia.org/sports/womens-basketball/polls/"
+#- sport: "Basketball"
+#  gender: "Women's"
+#  rank: "RV"
+#  poll: "NAIA Poll"
+#  record: "0-0"
+#  poll_url: "https://www.naia.org/sports/womens-basketball/polls/"
 
 - sport: "Basketball"
   gender: "Men's"
-  rank: 8
+  rank: 11
   poll: "NAIA Poll"
-  record: "6-0"
+  record: "8-2"
   poll_url: "https://www.naia.org/sports/mens-basketball/polls/"
 
 - sport: "Wrestling"
   gender: "Men's"
-  rank: 11
+  rank: 7
   poll: "NAIA Poll"
-  points: "108"
+  points: "137"
   poll_url: "https://www.naia.org/sports/mens-wrestling/ratings/"
 
   sport: "Wrestling"
   gender: "Women's"
-  rank: 5
+  rank: 8
   poll: "NAIA Poll"
-  points: "138"
+  points: "124"
   poll_url: "https://www.naia.org/sports/womens-wrestling/ratings/"
+
+# - sport: "Cheerleading"
+#  gender: "Coed"
+#  rank:
+#  poll: "NAIA Poll"
+#  points:
+#  poll_url: 
+
+# - sport: "Dance"
+#  gender: "Coed"
+#  rank:
+#  poll: "NAIA Poll"
+#  points:
+#  poll_url: 
+
+- sport: "Swimming"
+  gender: "Men's"
+  rank: 3
+  poll: "NAIA Ratings"
+  points: "623.51"
+  poll_url:"https://www.swimcloud.com/country/usa/college/division/naia/teams/?eventCourse=Y&gender=M&page=1&rankType=D&region=division_4&seasonId=30&sortBy=top50"
+
+- sport: "Swimming"
+  gender: "Women's"
+  ranks: 1
+  poll:"NAIA Ratings"
+  points: "608.98"
+  poll_url:"https://www.swimcloud.com/country/usa/college/division/naia/teams/?eventCourse=Y&gender=F&page=1&rankType=D&region=division_4&seasonId=30&sortBy=top50"
