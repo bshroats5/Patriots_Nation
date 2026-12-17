@@ -84,9 +84,9 @@
 
   sport: "Wrestling"
   gender: "Women's"
-  rank: 8
+  rank: 5
   poll: "NAIA Poll"
-  points: "124"
+  points: "137"
   poll_url: "https://www.naia.org/sports/womens-wrestling/ratings/"
 
 # - sport: "Cheerleading"
